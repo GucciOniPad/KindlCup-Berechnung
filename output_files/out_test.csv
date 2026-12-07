@@ -1,77 +1,151 @@
 name,team,result,points
-657,Giraffen,590.0,180
-658,Giraffen,590.0,180
-684,Gazelle Haidhausen,600.0,193
-603,Flitzeblitze,660.0,278
-608,Turbotornados,660.0,278
-611,Turbotornados,660.0,278
-614,Turbotornados,660.0,278
-655,Giraffen,670.0,294
-669,Bunte Hunde,670.0,294
-682,Gazelle Haidhausen,670.0,294
-612,Turbotornados,670.0,294
-619,Wirbelwinde,670.0,294
-681,Gazelle Haidhausen,700.0,342
-683,Gazelle Haidhausen,700.0,342
-618,Wirbelwinde,700.0,342
-676,Gazelle Haidhausen,710.0,359
-654,Giraffen,720.0,376
-672,Bunte Hunde,720.0,376
-677,Gazelle Haidhausen,720.0,376
-620,Wirbelwinde,720.0,376
-621,Wirbelwinde,720.0,376
-600,Flitzeblitze,730.0,393
-671,Bunte Hunde,730.0,393
-599,Flitzeblitze,740.0,411
-601,Flitzeblitze,740.0,411
-644,Wolfe,740.0,411
-645,Wolfe,740.0,411
-622,Wirbelwinde,740.0,411
-623,Wirbelwinde,740.0,411
-607,Flitzeblitze,750.0,429
-675,Gazelle Haidhausen,750.0,429
-679,Gazelle Haidhausen,750.0,429
-626,Chilli Willi,750.0,429
-581,Jahn Powerkids,760.0,448
-592,Jahn Powerkids,760.0,448
-604,Flitzeblitze,760.0,448
-649,Wolfe,760.0,448
-630,Chilli Willi,760.0,448
-584,Jahn Powerkids,770.0,466
-598,Flitzeblitze,770.0,466
-642,Wolfe,770.0,466
-670,Bunte Hunde,770.0,466
-617,Wirbelwinde,770.0,466
-668,Bunte Hunde,780.0,485
-632,Chilli Willi,780.0,485
-674,Bunte Hunde,790.0,505
-625,Chilli Willi,790.0,505
-616,Turbotornados,790.0,505
-647,Wolfe,800.0,524
-583,Jahn Powerkids,810.0,544
-585,Jahn Powerkids,810.0,544
-613,Turbotornados,810.0,544
-615,Turbotornados,810.0,544
-586,Jahn Powerkids,820.0,565
-652,Giraffen,820.0,565
-653,Giraffen,820.0,565
-656,Giraffen,820.0,565
-587,Jahn Powerkids,830.0,585
-643,Wolfe,830.0,585
-648,Wolfe,830.0,585
-650,Wolfe,830.0,585
-609,Turbotornados,830.0,585
-610,Turbotornados,830.0,585
-580,Jahn Powerkids,840.0,606
-629,Chilli Willi,840.0,606
-606,Flitzeblitze,870.0,671
-624,Chilli Willi,870.0,671
-582,Jahn Powerkids,880.0,693
-628,Chilli Willi,880.0,693
-631,Chilli Willi,880.0,693
-633,Chilli Willi,880.0,693
-673,Bunte Hunde,890.0,715
-627,Chilli Willi,890.0,715
-602,Flitzeblitze,900.0,738
-646,Wolfe,900.0,738
-651,Giraffen,930.0,808
+788,TSV Unterhaching,205.0,1045
+394,Speed Jumpers,205.0,1045
+293,Meitingen 10,200.0,980
+814,Geretsried,194.0,905
+296,Meitingen 10,188.0,832
+786,TSV Unterhaching,186.0,808
+371,High Jumper,186.0,808
+292,Meitingen 10,185.0,796
+239,Bunte Hunde,183.0,772
+185,SVEurasburg,182.0,761
+236,Bunte Hunde,182.0,761
+126,Starke Loewen,182.0,761
+381,Long Jumpers,182.0,761
+294,Meitingen 10,182.0,761
+813,Geretsried,182.0,761
+154,Youngstars,181.0,749
+155,Youngstars,181.0,749
+345,Giraffen,181.0,749
+122,Starke Loewen,181.0,749
+816,Geretsried,181.0,749
+385,Speed Jumpers,180.0,738
+299,Meitingen 10,180.0,738
+156,Youngstars,179.0,727
+188,SVEurasburg,179.0,727
+363,High Jumper,179.0,727
+824,Geretsried,179.0,727
+230,Bunte Hunde,178.0,715
+374,Long Jumpers,178.0,715
+187,SVEurasburg,177.0,704
+234,Bunte Hunde,177.0,704
+336,Giraffen,177.0,704
+792,TSV Unterhaching,177.0,704
+295,Meitingen 10,177.0,704
+785,TSV Unterhaching,176.0,693
+125,Starke Loewen,176.0,693
+340,Woelfe,176.0,693
+192,SVEurasburg,175.0,682
+194,SVEurasburg,175.0,682
+803,Chilli Willi,175.0,682
+343,Woelfe,174.0,671
+370,High Jumper,173.0,660
+811,Geretsried,173.0,660
+152,Youngstars,172.0,649
+190,SVEurasburg,172.0,649
+191,SVEurasburg,172.0,649
+248,Gazelle Haidhausen,172.0,649
+799,Chilli Willi,172.0,649
+373,High Jumper,172.0,649
+241,Gazelle Haidhausen,171.0,638
+815,Geretsried,171.0,638
+151,Youngstars,170.0,627
+801,Chilli Willi,170.0,627
+787,TSV Unterhaching,170.0,627
+368,High Jumper,170.0,627
+123,Starke Loewen,170.0,627
+204,Schaftlach,170.0,627
+110,Hechendorfer Gazellen,169.0,617
+364,High Jumper,169.0,617
+333,Woelfe,169.0,617
+341,Woelfe,169.0,617
+206,Schaftlach,169.0,617
+790,TSV Unterhaching,168.0,606
+383,Long Jumpers,168.0,606
+338,Woelfe,168.0,606
+247,Gazelle Haidhausen,167.0,596
+800,Chilli Willi,167.0,596
+804,Chilli Willi,167.0,596
+388,Speed Jumpers,167.0,596
+243,Gazelle Haidhausen,166.0,585
+802,Chilli Willi,166.0,585
+301,Meitingen 10,166.0,585
+795,Chilli Willi,165.0,575
+392,Speed Jumpers,165.0,575
+337,Woelfe,165.0,575
+797,Chilli Willi,164.0,565
+237,Bunte Hunde,164.0,565
+791,TSV Unterhaching,164.0,565
+267,Bad Kohlgrub,164.0,565
+796,Chilli Willi,163.0,555
+393,Speed Jumpers,163.0,555
+823,Geretsried,163.0,555
+195,SVEurasburg,162.0,544
+367,High Jumper,162.0,544
+377,Long Jumpers,162.0,544
+297,Meitingen 10,161.0,534
+150,Youngstars,160.0,524
+229,Bunte Hunde,160.0,524
+118,Starke Loewen,160.0,524
+376,Long Jumpers,160.0,524
+379,Long Jumpers,160.0,524
+821,Geretsried,160.0,524
+793,TSV Unterhaching,159.0,515
+208,Schaftlach,159.0,515
+153,Youngstars,158.0,505
+386,Speed Jumpers,158.0,505
+391,Speed Jumpers,158.0,505
+378,Long Jumpers,158.0,505
+244,Gazelle Haidhausen,157.0,495
+249,Gazelle Haidhausen,157.0,495
+372,High Jumper,157.0,495
+384,Long Jumpers,157.0,495
+339,Woelfe,157.0,495
+209,Schaftlach,157.0,495
+231,Bunte Hunde,155.0,476
+300,Meitingen 10,155.0,476
+157,Youngstars,154.0,466
+369,High Jumper,154.0,466
+389,Speed Jumpers,153.0,457
+233,Bunte Hunde,152.0,448
+264,Bad Kohlgrub,152.0,448
+119,Starke Loewen,152.0,448
+298,Meitingen 10,151.0,438
+203,Schaftlach,151.0,438
+189,SVEurasburg,150.0,429
+193,SVEurasburg,150.0,429
+116,Hechendorfer Gazellen,150.0,429
+265,Bad Kohlgrub,150.0,429
+347,Giraffen,149.0,420
+212,Schaftlach,149.0,420
+240,Gazelle Haidhausen,148.0,411
+242,Gazelle Haidhausen,148.0,411
+111,Hechendorfer Gazellen,148.0,411
+268,Bad Kohlgrub,148.0,411
+812,Geretsried,148.0,411
+186,SVEurasburg,147.0,402
+263,Bad Kohlgrub,147.0,402
+114,Hechendorfer Gazellen,146.0,393
+121,Starke Loewen,146.0,393
+235,Bunte Hunde,145.0,385
+375,Long Jumpers,144.0,376
+269,Bad Kohlgrub,143.0,367
+366,High Jumper,143.0,367
+211,Schaftlach,143.0,367
+822,Geretsried,142.0,359
+335,Giraffen,141.0,350
+365,High Jumper,141.0,350
+232,Bunte Hunde,140.0,342
+334,Woelfe,140.0,342
+113,Hechendorfer Gazellen,138.0,325
+390,Speed Jumpers,138.0,325
+382,Long Jumpers,138.0,325
+348,Giraffen,137.0,317
+115,Hechendorfer Gazellen,135.0,301
+794,TSV Unterhaching,134.0,294
+395,Speed Jumpers,132.0,278
+342,Woelfe,131.0,271
+210,Schaftlach,129.0,256
+117,Hechendorfer Gazellen,128.0,248
+112,Hechendorfer Gazellen,126.0,234
+344,Giraffen,110.0,132
